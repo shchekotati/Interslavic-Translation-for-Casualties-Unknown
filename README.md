@@ -4,4 +4,4 @@ A prototype translation for the game, based on the [semi-official Russian transl
 
 Not yet translated: character lines (everything after line 2442).
 
-If you care, please report any bugs/errors in [issues](https://github.com/shchekotati/Interslavic-Translation-for-Casualties-Unknown/issues).
+If you care, please report any translation errors in [issues](https://github.com/shchekotati/Interslavic-Translation-for-Casualties-Unknown/issues).
